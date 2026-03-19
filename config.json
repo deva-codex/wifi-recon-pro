@@ -1,0 +1,61 @@
+{
+  "scan_settings": {
+    "timeout": 60,
+    "max_devices_detailed_scan": 10,
+    "packet_capture_duration": 30,
+    "packet_count_limit": 1000,
+    "nmap_timing": "T4",
+    "top_ports": 1000
+  },
+  "database": {
+    "path": "network_recon.db",
+    "enable_logging": true,
+    "retention_days": 90
+  },
+  "reporting": {
+    "generate_json": true,
+    "generate_html": true,
+    "generate_pdf": true,
+    "auto_export": false,
+    "report_directory": "./reports"
+  },
+  "security": {
+    "enable_vulnerability_scanning": true,
+    "enable_rogue_ap_detection": true,
+    "risk_threshold_critical": 100,
+    "risk_threshold_high": 50,
+    "risk_threshold_medium": 20,
+    "alert_on_rogue_ap": true,
+    "alert_on_critical_vuln": true
+  },
+  "traffic_analysis": {
+    "enable_packet_capture": false,
+    "capture_interface": "auto",
+    "capture_filter": "",
+    "protocol_analysis": true,
+    "dns_monitoring": true
+  },
+  "scanning_methods": {
+    "use_arp_scan": true,
+    "use_scapy_arp": true,
+    "use_nmap": true,
+    "parallel_scanning": true
+  },
+  "gui": {
+    "window_width": 1200,
+    "window_height": 800,
+    "theme": "default",
+    "auto_refresh_interval": 5000
+  },
+  "notifications": {
+    "enable_terminal_notifications": true,
+    "enable_gui_notifications": true,
+    "sound_alerts": false
+  },
+  "advanced": {
+    "geolocation_enabled": false,
+    "threat_intelligence_enabled": false,
+    "machine_learning_enabled": false,
+    "api_enabled": false
+  }
+}

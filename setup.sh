@@ -293,7 +293,7 @@ Version=1.0
 Type=Application
 Name=WiFi Recon Pro
 Comment=Advanced Network Security Scanner
-Exec=python3 $(pwd)/wifi_recon_pro.py
+Exec=python3 $(pwd)/NetSpec.py
 Icon=network-workgroup
 Terminal=true
 Categories=Network;System;Security;
@@ -308,7 +308,7 @@ EOF
 # Set permissions
 set_permissions() {
     print_status "Setting permissions..."
-    chmod +x wifi_recon_pro.py
+    chmod +x NetSpec.py
     print_success "Permissions set"
 }
 
@@ -361,11 +361,11 @@ main() {
     echo ""
     echo -e "${CYAN}Next Steps:${NC}"
     echo "  1. Restart your terminal session"
-    echo "  2. Run the tool with: sudo python3 wifi_recon_pro.py"
+    echo "  2. Run the tool with: sudo python3 NetSpec.py"
     echo "  3. Or double-click the desktop icon (Linux GUI)"
     echo ""
     echo -e "${YELLOW}Note:${NC} Some features require root privileges (packet capture, WiFi scanning)"
-    echo -e "${YELLOW}Note:${NC} For best results, run with: sudo python3 wifi_recon_pro.py"
+    echo -e "${YELLOW}Note:${NC} For best results, run with: sudo python3 NetSpec.py"
     echo ""
     echo -e "${RED}WARNING:${NC} Only scan networks you own or have permission to test!"
     echo ""

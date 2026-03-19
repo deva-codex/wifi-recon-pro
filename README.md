@@ -129,7 +129,7 @@ pip3 install netifaces scapy matplotlib plotly sqlalchemy schedule python-nmap p
 ### Quick Start
 ```bash
 # Run with sudo for full features
-sudo python3 wifi_recon_pro.py
+sudo python3 NetSpec.py
 ```
 
 ### Scan Modes
@@ -137,7 +137,7 @@ sudo python3 wifi_recon_pro.py
 #### 1. Terminal Mode (Full Scan)
 Complete scan with all features and automatic report generation.
 ```bash
-sudo python3 wifi_recon_pro.py
+sudo python3 NetSpec.py
 # Select option 1
 ```
 
@@ -152,7 +152,7 @@ Features:
 #### 2. GUI Mode
 Interactive graphical interface with real-time monitoring.
 ```bash
-sudo python3 wifi_recon_pro.py
+sudo python3 NetSpec.py
 # Select option 2
 ```
 
@@ -166,7 +166,7 @@ Features:
 #### 3. Quick Scan
 Fast network discovery without detailed analysis.
 ```bash
-sudo python3 wifi_recon_pro.py
+sudo python3 NetSpec.py
 # Select option 3
 ```
 
@@ -178,7 +178,7 @@ Perfect for:
 #### 4. Deep Scan
 Comprehensive scan with traffic capture and analysis.
 ```bash
-sudo python3 wifi_recon_pro.py
+sudo python3 NetSpec.py
 # Select option 4
 ```
 
@@ -495,7 +495,7 @@ Suggestions for improvements:
 **"Permission denied" errors**
 ```bash
 # Run with sudo
-sudo python3 wifi_recon_pro.py
+sudo python3 NetSpec.py
 ```
 
 **"Tool not found" warnings**

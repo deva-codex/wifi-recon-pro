@@ -186,7 +186,7 @@ echo.
 :: Create desktop shortcut
 echo    [i] Creating desktop shortcut...
 set "SHORTCUT_PATH=%USERPROFILE%\Desktop\WiFi Recon Pro.lnk"
-set "TARGET_PATH=%CD%\wifi_recon_pro.py"
+set "TARGET_PATH=%CD%\NetSpec.py"
 set "ICON_PATH=%SystemRoot%\System32\shell32.dll,13"
 
 powershell -Command "$WshShell = New-Object -comObject WScript.Shell; $Shortcut = $WshShell.CreateShortcut('%SHORTCUT_PATH%'); $Shortcut.TargetPath = '%TARGET_PATH%'; $Shortcut.WorkingDirectory = '%CD%'; $Shortcut.IconLocation = '%ICON_PATH%'; $Shortcut.Save()" >nul 2>&1
@@ -223,7 +223,7 @@ echo    2. Install Nmap from https://nmap.org (optional but recommended)
 echo    3. Restart your command prompt/terminal
 echo    4. Run the tool:
 echo.
-echo       python wifi_recon_pro.py
+echo       python NetSpec.py
 echo.
 echo    OR
 echo.

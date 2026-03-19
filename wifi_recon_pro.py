@@ -277,7 +277,7 @@ class AdvancedNetworkReconPro:
         """Check if running as root"""
         if os.geteuid() != 0:
             self.log("WARNING: Some features require root privileges", "WARN")
-            self.log("Run with: sudo python3 wifi_recon_pro.py", "WARN")
+            self.log("Run with: sudo python3 NetSpec.py", "WARN")
             return False
         return True
     

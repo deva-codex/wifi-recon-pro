@@ -114,7 +114,7 @@ Create a `tests/` directory with test cases:
 ```python
 # tests/test_scanner.py
 import unittest
-from wifi_recon_pro import AdvancedNetworkReconPro
+from NetSpec import AdvancedNetworkReconPro
 
 class TestScanner(unittest.TestCase):
     def setUp(self):
